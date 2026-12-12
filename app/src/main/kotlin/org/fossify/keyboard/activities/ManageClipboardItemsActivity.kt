@@ -59,8 +59,8 @@ class ManageClipboardItemsActivity : SimpleActivity(), RefreshRecyclerViewListen
         setupTopAppBar(binding.clipboardAppbar, NavigationIcon.Arrow)
     }
 
-    override fun onActivityResult(requestCode: Int, resultCode: Int, resultData: Intent?) {
-        super.onActivityResult(requestCode, resultCode, resultData)
+    override fun onActivityResultReceived(requestCode: Int, resultCode: Int, resultData: Intent?) {
+        super.onActivityResultReceived(requestCode, resultCode, resultData)
         if (requestCode == PICK_EXPORT_CLIPS_INTENT && resultCode == Activity.RESULT_OK && resultData != null && resultData.data != null) {
             val outputStream = contentResolver.openOutputStream(resultData.data!!)
             exportClipsTo(outputStream)
@@ -132,7 +132,7 @@ class ManageClipboardItemsActivity : SimpleActivity(), RefreshRecyclerViewListen
                     addCategory(Intent.CATEGORY_OPENABLE)
 
                     try {
-                        startActivityForResult(this, PICK_EXPORT_CLIPS_INTENT)
+                        launchForResult(this, PICK_EXPORT_CLIPS_INTENT)
                     } catch (e: ActivityNotFoundException) {
                         toast(R.string.system_service_disabled, Toast.LENGTH_LONG)
                     } catch (e: Exception) {
@@ -184,7 +184,7 @@ class ManageClipboardItemsActivity : SimpleActivity(), RefreshRecyclerViewListen
                 type = "text/plain"
 
                 try {
-                    startActivityForResult(this, PICK_IMPORT_CLIPS_SOURCE_INTENT)
+                    launchForResult(this, PICK_IMPORT_CLIPS_SOURCE_INTENT)
                 } catch (e: ActivityNotFoundException) {
                     toast(R.string.system_service_disabled, Toast.LENGTH_LONG)
                 } catch (e: Exception) {
