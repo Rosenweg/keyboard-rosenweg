@@ -189,7 +189,7 @@ configurations.configureEach {
 
 dependencies {
     // Rosenweg Updater (ohne Geraet: alle Rosenweg-Apps aus dem Katalog der Anlage aktuell halten)
-    "fossImplementation"("ch.rosenweg4303:updater:0.2.0") // nur foss, siehe oben
+    "fossImplementation"("ch.rosenweg4303:updater:0.2.1") // nur foss, siehe oben
     implementation(libs.fossify.commons)
     implementation(libs.androidx.emoji2.bundled)
     implementation(libs.androidx.autofill)
