@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_launcher_name">Rosenweg Tastatur</string>
-    <string name="redirection_note">Bitte aktiviere Fossify Keyboard auf dem nächsten Bildschirm, damit sie als Tastatur verfügbar ist. Drücke nach der Aktivierung „Zurück“.</string>
+    <string name="redirection_note">Bitte aktivieren Sie Fossify Keyboard auf dem nächsten Bildschirm, damit sie als Tastatur verfügbar ist. Drücken Sie nach der Aktivierung „Zurück“.</string>
     <string name="change_keyboard">Tastatur wechseln</string>
     <string name="manage_clipboard_items">Elemente der Zwischenablage verwalten</string>
     <string name="manage_clipboard_empty">Ihre Zwischenablage ist leer.</string>
-    <string name="manage_clipboard_label">Sobald du einen Text kopierst, wird er hier angezeigt. Du kannst auch Clips anheften, damit sie später nicht verschwinden.</string>
+    <string name="manage_clipboard_label">Sobald Sie einen Text kopieren, wird er hier angezeigt. Sie können auch Clips anheften, damit sie später nicht verschwinden.</string>
     <string name="clear_clipboard_data">Daten in der Zwischenablage löschen</string>
     <string name="clear_clipboard_data_confirmation">Sollen wirklich die Daten in der Zwischenablage gelöscht werden\?</string>
     <string name="clipboard">Zwischenablage</string>
@@ -13,7 +13,7 @@
     <string name="clipboard_current">Aktuell</string>
     <string name="clipboard_pinned">Angeheftet</string>
     <string name="add_new_item">Ein neues Element hinzufügen</string>
-    <string name="manage_clips">Hier kannst du Clips verwalten oder hinzufügen, um schnell darauf zugreifen zu können.</string>
+    <string name="manage_clips">Hier können Sie Clips verwalten oder hinzufügen, um schnell darauf zugreifen zu können.</string>
     <string name="clip_text">Cliptext</string>
     <string name="pin_text">Text anheften</string>
     <string name="text_pinned">Der Text wurde angeheftet</string>
